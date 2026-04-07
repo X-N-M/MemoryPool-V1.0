@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MemoryPool-V1.0.vcxproj" Id="edbda381-1c0d-46c6-bde4-df3b91644974" />
+</Solution>
